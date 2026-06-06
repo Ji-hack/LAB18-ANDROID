@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0A0A14">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="28dp">
+
+        <!-- App title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MVVM COUNTER"
+            android:textColor="#7C4DFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.18"
+            android:layout_marginBottom="28dp"/>
+
+        <!-- Circular counter card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="240dp"
+            android:layout_height="240dp"
+            android:layout_marginBottom="28dp"
+            app:cardCornerRadius="120dp"
+            app:cardBackgroundColor="#16162A"
+            app:cardElevation="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Neutral"
+                    android:textColor="#7C4DFF"
+                    android:textSize="13sp"
+                    android:layout_marginBottom="6dp"/>
+
+                <TextView
+                    android:id="@+id/tvCount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="#F5F5F5"
+                    android:textSize="76sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/tvHistory"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="No operations yet"
+                    android:textColor="#777777"
+                    android:textSize="11sp"
+                    android:layout_marginTop="6dp"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Increment / Decrement buttons -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+
+            <Button
+                android:id="@+id/btnDecrement"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:text="−"
+                android:textSize="34sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#B00020"
+                android:layout_marginEnd="18dp"
+                style="@style/Widget.MaterialComponents.Button.UnelevatedButton"/>
+
+            <Button
+                android:id="@+id/btnIncrement"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:text="+"
+                android:textSize="34sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#00BFA5"
+                style="@style/Widget.MaterialComponents.Button.UnelevatedButton"/>
+
+        </LinearLayout>
+
+        <!-- Step selector label -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="STEP SIZE"
+            android:textColor="#777777"
+            android:textSize="10sp"
+            android:letterSpacing="0.12"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Step buttons -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp">
+
+            <Button
+                android:id="@+id/btnStep1"
+                android:layout_width="58dp"
+                android:layout_height="38dp"
+                android:text="×1"
+                android:textSize="11sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#311B92"
+                android:layout_marginEnd="8dp"
+                style="@style/Widget.MaterialComponents.Button.UnelevatedButton"/>
+
+            <Button
+                android:id="@+id/btnStep5"
+                android:layout_width="58dp"
+                android:layout_height="38dp"
+                android:text="×5"
+                android:textSize="11sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#311B92"
+                android:layout_marginEnd="8dp"
+                style="@style/Widget.MaterialComponents.Button.UnelevatedButton"/>
+
+            <Button
+                android:id="@+id/btnStep10"
+                android:layout_width="58dp"
+                android:layout_height="38dp"
+                android:text="×10"
+                android:textSize="11sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#311B92"
+                style="@style/Widget.MaterialComponents.Button.UnelevatedButton"/>
+
+        </LinearLayout>
+
+        <!-- Reset button -->
+        <Button
+            android:id="@+id/btnReset"
+            android:layout_width="190dp"
+            android:layout_height="46dp"
+            android:text="RESET"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#16162A"
+            android:layout_marginBottom="14dp"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"/>
+
+        <!-- Background thread button -->
+        <Button
+            android:id="@+id/btnBackground"
+            android:layout_width="210dp"
+            android:layout_height="46dp"
+            android:text="BG THREAD +STEP"
+            android:textColor="#7C4DFF"
+            android:backgroundTint="#16162A"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"/>
+
+    </LinearLayout>
+</ScrollView>
